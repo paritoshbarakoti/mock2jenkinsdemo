@@ -1,0 +1,10 @@
+<suite name="DemoWebShop Suite">
+	<listeners>
+		<listener class-name="com.ecom.demowebshop.genericutility.ListenerImpClass" />
+	</listeners>
+	<test name="DemoWebShop">
+		<classes>
+			<class name="com.ecom.demowebshop.DemoTest" />
+		</classes>
+	</test>
+</suite>
